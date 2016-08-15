@@ -1,1 +1,1 @@
-Welcome to the personal-projects wiki!
+Welcome to my page with programs I have written for C++ and Java classes. 
